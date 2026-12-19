@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-18T10:14:51.628403+00:00",
+  "timestamp": "2026-12-19T08:23:59.476483+00:00",
   "uptime_start": null,
   "uptime_seconds": 0,
   "streams": {
     "daily_minute": {
       "status": "completed",
-      "last_updated": "2026-12-18",
-      "segment_id": 12771,
-      "episodes_published": 12771
+      "last_updated": "2026-12-19",
+      "segment_id": 11744,
+      "episodes_published": 11744
     },
     "daily_lessons": {
       "status": "completed",
@@ -23,17 +23,17 @@
   "api_costs": {
     "today": {
       "elevenlabs": {
-        "calls": 2,
-        "cost_usd": 0.16542,
+        "calls": 1,
+        "cost_usd": 0.03741,
         "details": {
-          "characters": 5514
+          "characters": 1247
         }
       }
     },
-    "total_usd": 0.1654,
-    "month_estimate_usd": 3.24,
+    "total_usd": 0.0374,
+    "month_estimate_usd": 3.2,
     "daily_budget": 0.32,
-    "budget_pct": 51.3
+    "budget_pct": 11.6
   },
   "status": {
     "state": "idle",
